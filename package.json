@@ -26,7 +26,7 @@
     "@opentelemetry/sdk-node": "^0.300.0",
     "@opentelemetry/semantic-conventions": "^1.44.0",
     "@prometheus-io/client": "^0.16.1",
-    "express": "^5.2.1"
+    "express": "^5.3.0"
   },
   "resolutions": {
     "glob": "14.0.3"
